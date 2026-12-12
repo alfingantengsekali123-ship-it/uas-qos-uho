@@ -1,0 +1,90 @@
+{
+  "n_jendela": 1397,
+  "aturan_menyala_per_kelas_prediksi": {
+    "Baik": 0.763,
+    "Buruk": 1.0,
+    "Sedang": 0.77
+  },
+  "rata_cf_rekomendasi_teratas": {
+    "Baik": 0.777,
+    "Buruk": 0.613,
+    "Sedang": 0.298
+  },
+  "rekomendasi_teratas": [
+    {
+      "prediksi": "Baik",
+      "top_rek": "Jaringan tetap baik walau beban tinggi",
+      "n": 3
+    },
+    {
+      "prediksi": "Baik",
+      "top_rek": "Kualitas aman, tidak perlu tindakan",
+      "n": 205
+    },
+    {
+      "prediksi": "Baik",
+      "top_rek": "Segmen hilang sporadis, cukup dipantau",
+      "n": 1
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Pantau berkala dan perbesar jitter buffer aplikasi realtime",
+      "n": 6
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Periksa bandwidth uplink dan pembatasan kuota",
+      "n": 31
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Periksa link fisik/AP, interferensi, dan kabel",
+      "n": 3
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Periksa retransmisi TCP, kuat sinyal (RSSI), dan kanal Wi-Fi",
+      "n": 2
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Terapkan prioritas QoS (DSCP/queueing) untuk trafik realtime",
+      "n": 455
+    },
+    {
+      "prediksi": "Buruk",
+      "top_rek": "Terapkan traffic shaping / pembatasan per pengguna",
+      "n": 26
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Kualitas aman, tidak perlu tindakan",
+      "n": 5
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Pantau berkala dan perbesar jitter buffer aplikasi realtime",
+      "n": 303
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Periksa link fisik/AP, interferensi, dan kabel",
+      "n": 124
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Periksa retransmisi TCP, kuat sinyal (RSSI), dan kanal Wi-Fi",
+      "n": 18
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Segmen hilang sporadis, cukup dipantau",
+      "n": 1
+    },
+    {
+      "prediksi": "Sedang",
+      "top_rek": "Terapkan prioritas QoS (DSCP/queueing) untuk trafik realtime",
+      "n": 11
+    }
+  ]
+}

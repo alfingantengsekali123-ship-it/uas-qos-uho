@@ -1,0 +1,181 @@
+{
+  "Baseline (mayoritas)": {
+    "cv_f1_macro_mean": NaN,
+    "test": {
+      "akurasi": 0.4142857142857143,
+      "presisi_macro": 0.20714285714285716,
+      "recall_macro": 0.5,
+      "f1_macro": 0.29292929292929293
+    }
+  },
+  "Extra Trees": {
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 500
+    },
+    "cv_blok": {
+      "akurasi": [
+        0.9666,
+        0.0208
+      ],
+      "presisi_macro": [
+        0.8941,
+        0.1381
+      ],
+      "recall_macro": [
+        0.8993,
+        0.1382
+      ],
+      "f1_macro": [
+        0.8958,
+        0.137
+      ]
+    },
+    "cv_acak_f1_macro": [
+      0.9808,
+      0.0088
+    ],
+    "test": {
+      "akurasi": 0.9892857142857143,
+      "presisi_macro": 0.9873949579831933,
+      "recall_macro": 0.9908536585365854,
+      "f1_macro": 0.9890016366612111
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        116,
+        0
+      ],
+      [
+        0,
+        3,
+        161
+      ]
+    ],
+    "report": {
+      "Buruk": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Baik": {
+        "precision": 0.9747899159663865,
+        "recall": 1.0,
+        "f1-score": 0.9872340425531915,
+        "support": 116.0
+      },
+      "Sangat Baik": {
+        "precision": 1.0,
+        "recall": 0.9817073170731707,
+        "f1-score": 0.9907692307692307,
+        "support": 164.0
+      },
+      "accuracy": 0.9892857142857143,
+      "macro avg": {
+        "precision": 0.6582633053221288,
+        "recall": 0.6605691056910569,
+        "f1-score": 0.6593344244408074,
+        "support": 280.0
+      },
+      "weighted avg": {
+        "precision": 0.9895558223289316,
+        "recall": 0.9892857142857143,
+        "f1-score": 0.9893046527940145,
+        "support": 280.0
+      }
+    }
+  },
+  "Gradient Boosting": {
+    "params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 200
+    },
+    "cv_blok": {
+      "akurasi": [
+        0.9919,
+        0.0093
+      ],
+      "presisi_macro": [
+        0.9933,
+        0.0068
+      ],
+      "recall_macro": [
+        0.9865,
+        0.0194
+      ],
+      "f1_macro": [
+        0.9897,
+        0.013
+      ]
+    },
+    "cv_acak_f1_macro": [
+      0.9923,
+      0.0085
+    ],
+    "test": {
+      "akurasi": 1.0,
+      "presisi_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        116,
+        0
+      ],
+      [
+        0,
+        0,
+        164
+      ]
+    ],
+    "report": {
+      "Buruk": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Baik": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 116.0
+      },
+      "Sangat Baik": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 164.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 280.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 280.0
+      }
+    }
+  }
+}
