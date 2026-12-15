@@ -51,4 +51,39 @@ time.sleep(5); subprocess.Popen("./cf tunnel --url http://localhost:8501 > cf.lo
 - Distribusi kelas di data uji (kronologis) berbeda dari data latih → ada pergeseran data.
 
 ## Pernyataan penggunaan AI
-*(Sunting agar sesuai kenyataan sebelum dikumpulkan.)* Claude (Anthropic) dipakai untuk membantu merancang pelabelan, menulis kerangka kode pipeline/aturan/aplikasi, dan menyusun bahan paper. Saya memeriksa kode dengan menjalankannya sendiri, memahami setiap bagian, dan bertanggung jawab atas seluruh isi.
+Saya yang bertanda tangan di bawah ini:
+
+Nama: Muhammad Alfin  
+NIM: E1E125086  
+Program Studi: Teknik Informatika  
+Fakultas: Teknik  
+Universitas: Universitas Halu Oleo  
+
+Dengan ini menyatakan bahwa dalam proses penyusunan tugas/paper/penelitian yang berjudul:
+
+**"Pengembangan Model Klasifikasi Kualitas Jaringan Internet Kampus UHO
+Berbasis Quality of Service (QoS) Menggunakan Extra Trees, Gradient
+Boosting, dan Forward Chaining–Certainty Factor"**
+
+Saya menggunakan teknologi Artificial Intelligence (AI) sebagai alat bantu dalam proses pengerjaan, antara lain untuk:
+
+1. Membantu mencari ide dan referensi awal terkait topik yang dibahas.
+2. Membantu memahami konsep dan materi yang berkaitan dengan penelitian.
+3. Membantu memperbaiki tata bahasa, struktur kalimat, dan penyusunan tulisan.
+4. Membantu memberikan saran dalam proses pengolahan dan analisis data.
+5. Membantu menyusun serta mengevaluasi hasil pekerjaan.
+
+Saya menyatakan bahwa penggunaan AI dilakukan secara bertanggung jawab dan tidak dimaksudkan untuk menggantikan pemikiran, analisis, maupun tanggung jawab akademik saya sebagai penulis.
+
+Seluruh isi, hasil analisis, interpretasi, dan kesimpulan dalam tugas ini telah saya periksa dan menjadi tanggung jawab saya sepenuhnya. Saya juga memastikan bahwa penggunaan AI tidak dimaksudkan untuk melakukan plagiarisme, memanipulasi data, atau menyajikan informasi yang tidak dapat dipertanggungjawabkan.
+
+Demikian surat pernyataan ini saya buat dengan sebenar-benarnya agar dapat digunakan sebagaimana mestinya.
+
+Kendari, 2026
+
+Yang membuat pernyataan,
+
+
+
+**Muhammad Alfin**  
+NIM. E1E125086
